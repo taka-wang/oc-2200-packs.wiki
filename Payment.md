@@ -1,0 +1,7 @@
+- [自架購物平台－OpenCart購物商城11-歐付寶金流串接](https://www.minwt.com/website/opencart/12156.html)
+- [歐付寶](https://github.com/o-pay/OpenCart_2.3.0.2_Payment)
+- [綠界](https://www.ecpay.com.tw/Service/Appcntr_Shpcar)
+- [綠界廠商管理後台](https://vendor.ecpay.com.tw/Frame/Index)
+- [Pay2go](https://www.pay2go.com/info/Service_intro/api_document/member)
+- [Smilepay](http://www.smilepay.net/download/vy5f.asp)
+- [智付通 MPG ](https://web.spgateway.com/content/service_paymenttools)
