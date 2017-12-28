@@ -30,3 +30,6 @@
 
 ## 銷售管理 > 購物禮卷
 - 購物禮卷
+
+## Extension > Order Totals
+- shipping > edit > shipping estimator
