@@ -1,0 +1,8 @@
+- [網路白癡自己diy架購物車opencart](https://goo.gl/S6dkcY)
+- [How to Enable PHP cURL and Mcrypt – Required Components When Install OpenCart](https://goo.gl/r7ftYL)
+- [linux下安装opencart详细步骤](https://www.fish2bird.com/?p=591)
+- [DO安裝步驟|MySQL](https://www.digitalocean.com/community/tutorials/how-to-install-opencart-on-an-ubuntu-12-04-vps)
+- [官方安裝步驟](https://www.digitalocean.com/community/tutorials/how-to-install-opencart-on-an-ubuntu-12-04-vps)
+- [How to Install Opencart Manually](https://www.hostinger.com/tutorials/opencart/how-to-install-opencart-manually)
+- [vagrant permission issue](http://jeremykendall.net/2013/08/09/vagrant-synced-folders-permissions/)
+- [mysql table|Drop](https://www.liquidweb.com/kb/delete-a-mysql-database-on-linux-via-command-line/)
