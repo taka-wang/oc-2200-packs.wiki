@@ -2,9 +2,9 @@
 - 購物抵用金
 - 獎勵積點 
 - 稅率
-- 優惠卷 **開關** [doc](http://docs.opencart.com/marketing/coupon/)
-- 購物禮卷 **開關** [doc](http://docs.opencart.com/sale/gift-voucher/)
-- 運費 **運費預估開關**
+- 優惠卷 **[開關]** [doc](http://docs.opencart.com/marketing/coupon/)
+- 購物禮卷 **[開關]** [doc](http://docs.opencart.com/sale/gift-voucher/)
+- 運費 **[運費預估開關]**
 
 ## 系統管理 > 商店管理
 - 店名等資料
